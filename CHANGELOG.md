@@ -1,3 +1,22 @@
+## [0.32.6](https://gitlab.com/lx-industries/rmcp-openapi/compare/v0.32.5...v0.32.6) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency cli/cli to v2.106.0 ([9fae430](https://gitlab.com/lx-industries/rmcp-openapi/commit/9fae430a20a8f1c2407eb838bf08cdf434216d93))
+* **deps:** update dependency gitlab-org/cli to v1.132.0 ([3e2b3ac](https://gitlab.com/lx-industries/rmcp-openapi/commit/3e2b3ac68af68a11d62416d4c3828aa8807daf4b))
+* **deps:** update dependency gitlab-org/cli to v1.133.0 ([e07d2ad](https://gitlab.com/lx-industries/rmcp-openapi/commit/e07d2adcc8f564faa1953b2015e9b5c09e5f7e71))
+* **deps:** update dependency mozilla/sccache to v0.20.0 ([054205b](https://gitlab.com/lx-industries/rmcp-openapi/commit/054205bcf5d6fa9fd92d58bc66370796069b0572))
+* **deps:** update dependency mozilla/sccache to v0.20.1 ([73840cb](https://gitlab.com/lx-industries/rmcp-openapi/commit/73840cb99d6389b115ba366d0bba39b733129fdb))
+* **deps:** update dependency rust-cross/cargo-xwin to v0.24.2 ([aec1256](https://gitlab.com/lx-industries/rmcp-openapi/commit/aec125658d392350fd7c0bb6907a5bd5c4ceba39))
+* **deps:** update node.js to 49f7ada ([431e3be](https://gitlab.com/lx-industries/rmcp-openapi/commit/431e3be4112c1a171182ad195ea5ba5f9b9312a2))
+* **deps:** update rust crate anyhow to v1.0.105 ([07e9f6a](https://gitlab.com/lx-industries/rmcp-openapi/commit/07e9f6ae6ffef4d9425eaf121ed933b2d5beb8b4))
+* **deps:** update rust crate clap to v4.6.10 ([f2244df](https://gitlab.com/lx-industries/rmcp-openapi/commit/f2244dfb332accfde3f72987e58074c61b3328e2))
+* **deps:** update rust crate jsonschema to v0.63.1 ([a64dd45](https://gitlab.com/lx-industries/rmcp-openapi/commit/a64dd456dd0f9936cf19e3866004a2d522ebe8f9))
+* **deps:** update rust images ([6591a3d](https://gitlab.com/lx-industries/rmcp-openapi/commit/6591a3d5622770a678a3ea9967b72e2b410350bc))
+* **deps:** update rust images ([86729aa](https://gitlab.com/lx-industries/rmcp-openapi/commit/86729aada2a8621fcc6acac5ced74a083864a224))
+* **deps:** update ubuntu:noble docker digest to 562111b ([465319c](https://gitlab.com/lx-industries/rmcp-openapi/commit/465319c02bcd3efa0dbc973c4c041633353ca34c))
+
 ## [0.32.5](https://gitlab.com/lx-industries/rmcp-openapi/compare/v0.32.4...v0.32.5) (2026-11-23)
 
 
