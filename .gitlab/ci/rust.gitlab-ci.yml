@@ -37,7 +37,7 @@
 
 # Unified Rust job template - consolidated configuration for all Rust jobs
 .rust-template:
-  image: registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-unknown-linux-gnu@sha256:6b31d4afeb2a6b474b5fb2ec3f81e4d8dbe2655d9e0c3117e48021344de91d1b
+  image: registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-unknown-linux-gnu@sha256:b3694d6ce252606b5bb3e29d8939000daa667e1cce95ea1436b5f48fb950ecc9
   variables:
     # Assume the PWD is CI_PROJECT_DIR, this way we don't have to deal with
     # Windows (`\`) vs Linux (`/`) path separators.
@@ -81,7 +81,7 @@ build:x86_64-unknown-linux-gnu:
 
 # Windows cross-compilation build job
 build:x86_64-pc-windows-msvc:
-  image: registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-pc-windows-msvc@sha256:3a0f96431e25ac512137e7e28a5a245d86564f7c0561f95decaacd71776cbaf1
+  image: registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-pc-windows-msvc@sha256:7c77d4fa1fb4caab290b4980fd157926fe89cd5ea23ef9583d90ffc050a950a8
   extends:
     - .sccache-rust
   stage: build

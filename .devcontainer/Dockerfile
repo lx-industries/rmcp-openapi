@@ -7,7 +7,7 @@
 
 # -- Base: CI image (Rust toolchain + cargo-nextest, typos, sccache) -----------
 # renovate: datasource=docker registryUrl=https://registry.gitlab.com depName=lx-industries/rmcp-openapi/images/rust
-FROM registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-unknown-linux-gnu@sha256:6b31d4afeb2a6b474b5fb2ec3f81e4d8dbe2655d9e0c3117e48021344de91d1b
+FROM registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-unknown-linux-gnu@sha256:b3694d6ce252606b5bb3e29d8939000daa667e1cce95ea1436b5f48fb950ecc9
 
 # -- Environment (set early so tool installers use the right paths) -----------
 ENV HOME=/tmp/home
