@@ -81,7 +81,7 @@ build:x86_64-unknown-linux-gnu:
 
 # Windows cross-compilation build job
 build:x86_64-pc-windows-msvc:
-  image: registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-pc-windows-msvc@sha256:7c77d4fa1fb4caab290b4980fd157926fe89cd5ea23ef9583d90ffc050a950a8
+  image: registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-pc-windows-msvc@sha256:eedea5abcd1153f509d35db7c127300eeece2824419fc7fe053bb6f2213b7f37
   extends:
     - .sccache-rust
   stage: build
