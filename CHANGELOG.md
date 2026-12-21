@@ -1,3 +1,32 @@
+## [0.32.7](https://gitlab.com/lx-industries/rmcp-openapi/compare/v0.32.6...v0.32.7) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency casey/just to v1.60.0 ([9a53fb1](https://gitlab.com/lx-industries/rmcp-openapi/commit/9a53fb15591f00a3c0b4039094d17ba33486f81d))
+* **deps:** update dependency cli/cli to v2.108.0 ([833de2c](https://gitlab.com/lx-industries/rmcp-openapi/commit/833de2cc7af81a38a2933aecc560f717f17730b3))
+* **deps:** update dependency crate-ci/typos to v1.53.0 ([b7cada3](https://gitlab.com/lx-industries/rmcp-openapi/commit/b7cada3f736cccf34c5778a631ecba6b232632d9))
+* **deps:** update dependency gitlab-org/cli to v1.140.0 ([210a4e4](https://gitlab.com/lx-industries/rmcp-openapi/commit/210a4e48da4b6837d15699e1a3a9d766c7e832d2))
+* **deps:** update dependency mozilla/sccache to v0.21.0 ([2657519](https://gitlab.com/lx-industries/rmcp-openapi/commit/2657519ecb1e96e91f6360d3283a2ccf932b471c))
+* **deps:** update dependency mozilla/sccache to v0.22.0 ([ec3b2b4](https://gitlab.com/lx-industries/rmcp-openapi/commit/ec3b2b482a66669afbcde1e9079fa66f9fd6ce47))
+* **deps:** update dependency rust-cross/cargo-xwin to v0.25.0 ([d25883a](https://gitlab.com/lx-industries/rmcp-openapi/commit/d25883ae9f517eadb5631e8ac3e3f5594cacc0ff))
+* **deps:** update node.js to 94e2ee3 ([0f6c453](https://gitlab.com/lx-industries/rmcp-openapi/commit/0f6c453ea5e855539ecd5b8a073f32e4b3e94eb1))
+* **deps:** update node.js to v24.24.0 ([597d684](https://gitlab.com/lx-industries/rmcp-openapi/commit/597d684a35a548c8b11d31f7438d3521936c7444))
+* **deps:** update registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-pc-windows-msvc docker digest to 3a0f964 ([bed642a](https://gitlab.com/lx-industries/rmcp-openapi/commit/bed642a1dea7ade720b564140158936d2f62ad0a))
+* **deps:** update registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-pc-windows-msvc docker digest to eedea5a ([aebbed4](https://gitlab.com/lx-industries/rmcp-openapi/commit/aebbed41d7e08ff887cb58211475f46fc00279cf))
+* **deps:** update registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-unknown-linux-gnu docker digest to 6b31d4a ([df8e0ac](https://gitlab.com/lx-industries/rmcp-openapi/commit/df8e0ace0d13f79cb1adb679a4abd39105388455))
+* **deps:** update registry.gitlab.com/lx-industries/rmcp-openapi/images/rust:1.99.1-x86_64-unknown-linux-gnu docker digest to bd1c3e4 ([b914dd3](https://gitlab.com/lx-industries/rmcp-openapi/commit/b914dd3e26f257906e2947ee607d33bda27a4771))
+* **deps:** update rust crate bon to v3.11.0 ([370b28a](https://gitlab.com/lx-industries/rmcp-openapi/commit/370b28ad3339f4b701d5673c2fea6cc647a0b9d9))
+* **deps:** update rust crate http to v1.6.0 ([2ac88c3](https://gitlab.com/lx-industries/rmcp-openapi/commit/2ac88c3ab132f497a2f8b7f390fc9afc484b23dd))
+* **deps:** update rust crate indexmap to v2.15.0 ([e6dbe1a](https://gitlab.com/lx-industries/rmcp-openapi/commit/e6dbe1aa6f40d86d9de6c635f86fdaf61218608b))
+* **deps:** update rust crate serde to v1.0.230 ([ebb71ee](https://gitlab.com/lx-industries/rmcp-openapi/commit/ebb71ee693a8a2fd99b75279583608eb91b55b02))
+* **deps:** update rust crate serde_json to v1.0.157 ([d4e0ba0](https://gitlab.com/lx-industries/rmcp-openapi/commit/d4e0ba02e936f22e724dc44b1c1a419426f36be7))
+* **deps:** update rust crate tokio to v1.54.2 ([dc09aea](https://gitlab.com/lx-industries/rmcp-openapi/commit/dc09aea7dab23694fa2954908e704fe4abf7d4cd))
+* **deps:** update rust images ([fb49b53](https://gitlab.com/lx-industries/rmcp-openapi/commit/fb49b53295d20c078241ba181fa869eae693b653))
+* **deps:** update tokio-tracing monorepo ([5bbb0a5](https://gitlab.com/lx-industries/rmcp-openapi/commit/5bbb0a5b6ff09222bf1053049967c12a069cf6e8))
+* **deps:** update ubuntu:noble docker digest to 541f4bc ([2f1b575](https://gitlab.com/lx-industries/rmcp-openapi/commit/2f1b5750266eaaf74361bef274f491e5b783ba78))
+* **deps:** update ubuntu:noble docker digest to b70dd3c ([0ee8bcf](https://gitlab.com/lx-industries/rmcp-openapi/commit/0ee8bcfeae06b116bf1e663fb8c925a79cd981fb))
+
 ## [0.32.6](https://gitlab.com/lx-industries/rmcp-openapi/compare/v0.32.5...v0.32.6) (2026-11-30)
 
 
