@@ -1,3 +1,15 @@
+## [0.32.8](https://gitlab.com/lx-industries/rmcp-openapi/compare/v0.32.7...v0.32.8) (2026-12-28)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency gitlab-org/cli to v1.141.0 ([1bbd5d5](https://gitlab.com/lx-industries/rmcp-openapi/commit/1bbd5d50f1bba93c54c115badceff6f630e2d209))
+* **deps:** update dependency mozilla/sccache to v0.23.0 ([97c3132](https://gitlab.com/lx-industries/rmcp-openapi/commit/97c313229e7b8a4bd617967e0e0c6e4f476e8d2b))
+* **deps:** update rust crate jsonschema to 0.67.0 ([6935d55](https://gitlab.com/lx-industries/rmcp-openapi/commit/6935d555e11c74726e1c81c8219518b1131e75e3))
+* **deps:** update rust crate thiserror to v2.0.24 ([afa1ae9](https://gitlab.com/lx-industries/rmcp-openapi/commit/afa1ae93931e5a253111b076c1b84b16799af4f0))
+* **deps:** update rust crate tokio to v1.55.0 ([1eed9da](https://gitlab.com/lx-industries/rmcp-openapi/commit/1eed9dac4e8d497d80667fa261d7d5ffff74c375))
+* **deps:** update rust images ([78fb3d9](https://gitlab.com/lx-industries/rmcp-openapi/commit/78fb3d9f857e6965cc47ced8ed4c29ded3f49c29))
+
 ## [0.32.7](https://gitlab.com/lx-industries/rmcp-openapi/compare/v0.32.6...v0.32.7) (2026-12-21)
 
 
